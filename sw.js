@@ -1,5 +1,5 @@
 // Cache-first service worker: the whole app works with no connection after the first visit.
-const CACHE = 'headache-log-v1';
+const CACHE = 'headache-log-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
